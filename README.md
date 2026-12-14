@@ -27,6 +27,7 @@ Fork and contribute if you have a favorite Git tool that isn't listed here! Only
 * [Gitnuro](https://gitnuro.jetpackdroid.com/): Open-source cross-platform Git client built with Kotlin and Compose.
 * [GitFiend](https://gitfiend.com/): Free cross-platform desktop Git client.
 * [Vershd](https://vershd.io/): Free-for-personal-use Git GUI for desktop platforms.
+* [Adar](https://adargit.com/): Open-source Git client for macOS, Windows and Linux with a commit graph and worktree reviews.
 
 ## Terminal UI and CLI Enhancements
 
