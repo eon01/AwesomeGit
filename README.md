@@ -91,6 +91,7 @@ Fork and contribute if you have a favorite Git tool that isn't listed here! Only
 * [release-it](https://github.com/webpro/release-it): Automate releases, tags, and changelog generation.
 * [git-town](https://github.com/git-town/git-town): Automate common Git branching workflows.
 * [gitflow](https://github.com/nvie/gitflow): Command-line helpers for the Git Flow model.
+* [Backport Revert Alert](https://github.com/uniqueopensource/backport-revert-alert): GitHub Action that shows which release branches received a reverted fix and which backport pull requests are still open.
 
 ## Security and Signing
 
